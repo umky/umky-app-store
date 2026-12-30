@@ -2,7 +2,7 @@ manifestVersion: 1
 id: umky-app-selkies
 name: Selkies
 tagline: Remote desktop
-icon: https://selkies-project.github.io/selkies/assets/logo/icon-512x512.png
+icon: https://www.gravatar.com/avatar/43bbe74c9925ba1647aab2bbe6638f18?s=120&r=g&d=404
 category: General
 version: "2.3.2"
 port: 4775
