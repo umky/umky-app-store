@@ -1,13 +1,11 @@
 version: "3.7"
 
 services:
-
   app_proxy:
     environment:
-      # The format here is: <app-id>_<docker-service-name>_1
       APP_HOST: umky-app-selkies_server_1
       APP_PORT: 3000
-    
+
   server:
     image: ghcr.io/linuxserver/baseimage-selkies:debiantrixie
     restart: on-failure
@@ -15,11 +13,5 @@ services:
       - PUID=1000
       - PGID=1000
     volumes:
-      - type: bind
-        source: ${APP_DATA_ROOT}/data
-        target: /data
-        read_only: false
-        bind:
-          create_host_path: false
-    shm_size: 1gb
-    container_name: selkies_server_1
+      - ${APP_DATA_DIR}/data/config:/config
+    shm_size: "1gb"
