@@ -6,9 +6,20 @@ services:
     environment:
       # The format here is: <app-id>_<docker-service-name>_1
       APP_HOST: umky-app-selkies_server_1
-      APP_PORT: 4774
+      APP_PORT: 3000
     
   server:
-    image: getumbrel/community-app-store-hello-world:latest
-    user: "1000:1000"
-    init: true
+    image: ghcr.io/linuxserver/baseimage-selkies:debiantrixie
+    restart: on-failure
+    environment:
+      - PUID=1000
+      - PGID=1000
+    volumes:
+      - type: bind
+        source: ${APP_DATA_ROOT}/data
+        target: /data
+        read_only: false
+        bind:
+          create_host_path: false
+    shm_size: 1gb
+    container_name: selkies_server_1
