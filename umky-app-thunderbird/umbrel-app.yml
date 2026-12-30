@@ -1,50 +1,27 @@
-storage:
-  dataRoot: data
-category: files
-name: Obsidian
-version: "1.16.2"
-tagline: The private and flexible writing app that adapts to the way you think
+manifestVersion: 1
+id: umky-app-thunderbird
+name: Thunderbird
+tagline: Replace this tagline with your app's tagline
+icon: https://assets-prod.sumo.prod.webservices.mozgcp.net/media/uploads/products/2024-02-12-07-36-53-599028_1.png
+category: Mail
+version: "Latest"
+port: 4995
 description: >-
-  Obsidian is a home for your notes, from a quick thought to years of research. This is the full desktop app, opened in your browser.
+  Add your app's description here.
 
 
-  Link one note to another by typing its name in double brackets. Each note shows what links back to it, and the graph draws all your notes as a map, so you can see how your ideas connect.
+  You can also add newlines!
 
-
-  Lay out notes, images and web pages on an endless canvas, or turn a set of notes into a table, cards or a board that you can sort and filter.
-
-
-  Shape it to the way you think with thousands of community plugins and themes, for things like calendars, task lists, diagrams and flashcards.
-
-
-  Every note is saved as a plain Markdown text file on your Umbrel, so you can open your writing in any text editor, with or without Obsidian.
-
-
-  Free to use, for personal notes and for work.
-releaseNotes: |-
-  Obsidian starts faster and gives you more ways to organize your notes.
-
-  - Choose a default template for new notes in Settings → Files and links.
-  - Rename or move a tag in the Tags view to update it and its nested tags across your vault.
-  - Use the new calendar and time picker in note properties, or type a date in your preferred format.
-  - Obsidian now saves your last edits to a card when you close its canvas.
-  - Fixed a security issue that could let the plugin installation command write files outside an untrusted vault.
-
-  Full release notes are available at https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/
-developer: Obsidian
-website: https://obsidian.md/
-dependencies: []
-repo: https://github.com/linuxserver/docker-obsidian
-support: https://github.com/linuxserver/docker-obsidian/issues
-port: 3435
+developer: Mozilla
+website: https://www.thunderbird.net
+submitter: umky
+submission: 
+repo: https://hub.docker.com/r/linuxserver/thunderbird
+support: 
 gallery:
-  - 1.webp
-  - 2.webp
-  - 3.webp
-  - 4.webp
-  - 5.webp
-  - 6.webp
+releaseNotes: >-
+  Add what's new in the latest version of your app here.
+dependencies: []
 path: ""
-requiresHttps: true
-submitter: al-lac
-submission: https://github.com/getumbrel/umbrel-apps/pull/1921
+defaultUsername: ""
+defaultPassword: ""

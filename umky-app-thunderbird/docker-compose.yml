@@ -1,23 +1,14 @@
-version: '3.7'
+version: "3.7"
+
 services:
+
   app_proxy:
     environment:
-      APP_HOST: obsidian_server_1
-      APP_PORT: 3000
-    container_name: obsidian_app_proxy_1
+      # The format here is: <app-id>_<docker-service-name>_1
+      APP_HOST: umky-app-thunderbird_server_1
+      APP_PORT: 4994
+    
   server:
-    image: >-
-      linuxserver/obsidian:1.16.2@sha256:c920118d4c07f7b7e8448f476a0185ea69ce8bcb5197c55f4557fb98d9292508
-    restart: on-failure
-    environment:
-      - PUID=1000
-      - PGID=1000
-    volumes:
-      - type: bind
-        source: ${APP_DATA_ROOT}/config
-        target: /config
-        read_only: false
-        bind:
-          create_host_path: false
-    shm_size: 1gb
-    container_name: obsidian_server_1
+    image: getumbrel/community-app-store-hello-world:latest
+    user: "1000:1000"
+    init: true

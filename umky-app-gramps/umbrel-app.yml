@@ -5,7 +5,7 @@ tagline: Replace this tagline with your app's tagline
 icon: https://www.grampsweb.org/logo.svg
 category: Development
 version: "25.11.0"
-port: 5056
+port: 4445
 description: >-
   Add your app's description here.
 

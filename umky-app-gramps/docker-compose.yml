@@ -6,7 +6,7 @@ services:
     environment:
       # The format here is: <app-id>_<docker-service-name>_1
       APP_HOST: umky-app-gramps_server_1
-      APP_PORT: 5055
+      APP_PORT: 4444
     
   server:
     image: getumbrel/community-app-store-hello-world:latest
